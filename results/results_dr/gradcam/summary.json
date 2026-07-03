@@ -1,0 +1,6 @@
+{
+  "seed": 20260619,
+  "device": "cuda",
+  "n_cases": 6,
+  "output_dir": "experiment/results_dr/gradcam"
+}

@@ -1,0 +1,23 @@
+{
+  "dataset": "Messidor-2 external validation",
+  "n_images": 1744,
+  "label_distribution": {
+    "0": 1017,
+    "1": 270,
+    "2": 347,
+    "3": 75,
+    "4": 35
+  },
+  "image_dir": "data/dr/messidor2/messidor-2/messidor-2/preprocess",
+  "device": "cuda",
+  "n_checkpoints": 18,
+  "outputs": [
+    "single_model_external_metrics.csv",
+    "ensemble_external_metrics.csv",
+    "ensemble_external_grouped.csv",
+    "external_baseline_vs_ore_grouped.csv",
+    "ore_mean_all6_seed*_predictions.csv",
+    "ore_mean_all18_predictions.csv"
+  ],
+  "single_model_predictions_saved": true
+}

@@ -1,0 +1,3 @@
+method,qwk,qwk,macro_f1,macro_f1,referable_auroc,referable_auroc,referable_auprc,referable_auprc,accuracy,accuracy,referable_brier,referable_brier,referable_ece10,referable_ece10,referable_sensitivity,referable_sensitivity,referable_specificity,referable_specificity
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+ore_mean_all6,0.40125864963480723,0.02763081000486079,0.32569716782485264,0.013956452724816599,0.8112267827803933,0.013969926874820496,0.6849177126005629,0.016291474335612996,0.6076070336391437,0.0016552473313923058,0.17146224776903787,0.0029771151352992226,0.16315631224054328,0.007763106718694336,0.2713347921225383,0.0,0.984977984977985,0.003671962413560674

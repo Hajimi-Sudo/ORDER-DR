@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local data and generated training outputs
+data/
+datasets/
+aptos2019/
+messidor2/
+experiment/logs/
+*.log
+
+# Large model artifacts should be released deliberately, not by accident.
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# LaTeX/build and archive artifacts
+*.aux
+*.blg
+*.bbl
+*.out
+*.toc
+*.zip
+

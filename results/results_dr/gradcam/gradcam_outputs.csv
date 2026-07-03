@@ -1,0 +1,7 @@
+case,id_code,case_type,true_grade,argmax_prediction,referable_prob,output_image
+1,20060407_41312_0200_PP.png,true_negative_low_risk,0,0,1.6007346857804805e-05,case1_20060407_41312_0200_PP_gradcam.png
+2,20051216_45873_0200_PP.png,true_negative_low_risk,0,0,1.9270195480203256e-05,case2_20051216_45873_0200_PP_gradcam.png
+3,20051216_47024_0200_PP.png,true_positive_high_risk,3,2,0.9997185468673706,case3_20051216_47024_0200_PP_gradcam.png
+4,20060523_50489_0100_PP.png,true_positive_high_risk,3,3,0.9985191822052002,case4_20060523_50489_0100_PP_gradcam.png
+5,IM000248.JPG,false_negative,2,2,0.49312958121299744,case5_IM000248_gradcam.png
+6,20051205_31994_0400_PP.png,false_negative,2,2,0.4891101121902466,case6_20051205_31994_0400_PP_gradcam.png

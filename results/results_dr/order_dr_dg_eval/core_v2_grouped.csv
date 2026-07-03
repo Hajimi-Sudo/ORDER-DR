@@ -1,0 +1,6 @@
+run_family,model,split,rule,qwk,qwk,macro_f1,macro_f1,referable_auroc,referable_auroc,referable_auprc,referable_auprc,accuracy,accuracy,referable_brier,referable_brier,referable_sensitivity,referable_sensitivity,referable_specificity,referable_specificity
+,,,,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+paper_dg_order_dr_dg_convnext_tiny_448,order_dr_dg_convnext_tiny,aptos_test,argmax_0p5,0.8988276124592492,,0.6428756271705867,,0.9810205564926427,,0.9642561831381794,,0.8309090909090909,,0.05807386840398967,,0.9820627802690582,,0.8929663608562691,
+paper_dg_order_dr_dg_convnext_tiny_448,order_dr_dg_convnext_tiny,aptos_test,valid_qwk_thresholds,0.9169265641243591,,0.6557503382896762,,0.9810205564926427,,0.9642561831381794,,0.8309090909090909,,0.05807386840398967,,0.9775784753363229,,0.8990825688073395,
+paper_dg_order_dr_dg_convnext_tiny_448,order_dr_dg_convnext_tiny,messidor2_external,argmax_0p5,0.554945420475776,,0.379440569404751,,0.8685678532505666,,0.766447970821628,,0.6444954128440367,,0.1387922465801239,,0.4310722100656455,,0.9836829836829837,
+paper_dg_order_dr_dg_convnext_tiny_448,order_dr_dg_convnext_tiny,messidor2_external,valid_qwk_thresholds,0.5526251190558016,,0.37821192052771,,0.8685678532505666,,0.766447970821628,,0.6267201834862385,,0.1387922465801239,,0.41575492341356673,,0.986013986013986,

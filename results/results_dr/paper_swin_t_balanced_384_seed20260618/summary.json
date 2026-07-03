@@ -1,0 +1,31 @@
+{
+  "best": {
+    "epoch": 19,
+    "train_loss": 0.09127501795007456,
+    "lr": 3.4549150281252636e-05,
+    "device": "cuda",
+    "pretrained": true,
+    "class_balanced": true,
+    "valid_accuracy": 0.8907103825136612,
+    "valid_macro_f1": 0.7926039333398203,
+    "valid_qwk": 0.9331461437434899,
+    "valid_referable_prevalence": 0.40619307832422585,
+    "valid_referable_auroc": 0.994731629480866,
+    "valid_referable_auprc": 0.9921550379655433,
+    "test_accuracy": 0.8618181818181818,
+    "test_macro_f1": 0.730198314393362,
+    "test_qwk": 0.9163142779253548,
+    "test_referable_prevalence": 0.40545454545454546,
+    "test_referable_auroc": 0.9812262585537774,
+    "test_referable_auprc": 0.9709985210570091
+  },
+  "model": "swin_t",
+  "mode": "train",
+  "seed": 20260618,
+  "pretrained": true,
+  "class_balanced": true,
+  "augmentation": "standard",
+  "cuda": true,
+  "selection_metric": "valid_qwk",
+  "report_metric": "test_qwk"
+}

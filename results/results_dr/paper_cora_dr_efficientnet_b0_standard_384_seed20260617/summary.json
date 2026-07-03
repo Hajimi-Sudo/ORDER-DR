@@ -1,0 +1,31 @@
+{
+  "best": {
+    "epoch": 21,
+    "train_loss": 0.5157622658760748,
+    "lr": 5.000000000000003e-05,
+    "device": "cuda",
+    "pretrained": true,
+    "class_balanced": true,
+    "valid_accuracy": 0.8360655737704918,
+    "valid_macro_f1": 0.6734785609580843,
+    "valid_qwk": 0.906641127479977,
+    "valid_referable_prevalence": 0.40619307832422585,
+    "valid_referable_auroc": 0.9764642768714408,
+    "valid_referable_auprc": 0.9547464708783233,
+    "test_accuracy": 0.8381818181818181,
+    "test_macro_f1": 0.6998169568276876,
+    "test_qwk": 0.8904480731166559,
+    "test_referable_prevalence": 0.40545454545454546,
+    "test_referable_auroc": 0.9786755529957076,
+    "test_referable_auprc": 0.963676220748893
+  },
+  "model": "cora_dr_efficientnet_b0",
+  "mode": "train",
+  "seed": 20260617,
+  "pretrained": true,
+  "class_balanced": true,
+  "augmentation": "standard",
+  "cuda": true,
+  "selection_metric": "valid_qwk",
+  "report_metric": "test_qwk"
+}

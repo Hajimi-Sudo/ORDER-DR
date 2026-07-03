@@ -1,0 +1,16 @@
+{
+  "n_bootstrap": 2000,
+  "seeds": [
+    20260617,
+    20260618,
+    20260619
+  ],
+  "outputs": [
+    "final_metrics_by_seed.csv",
+    "final_metrics_grouped.csv",
+    "confusion_and_recall_by_seed.csv",
+    "paired_bootstrap_ore_vs_resnet18.csv",
+    "paired_bootstrap_grouped.csv",
+    "confusion_*.png"
+  ]
+}
